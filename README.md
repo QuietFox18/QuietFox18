@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey all, I'm QuietFox18
 
-<!--
-**QuietFox18/QuietFox18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · Catalan & French
 
-Here are some ideas to get you started:
+> Hello world! AI engineer — C# — space 🌙
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a researcher. Less talk, more commits. Based in Tartu.
+
+**What do you work with?**
+`Go & Docker` · `Kotlin` · `Go` · `Python, Go & Rust` · `JavaScript & React`.
+
+**What are you working on right now?**
+Learning Python and Perl; Building a Rust rewrite of something.
+
+**Which languages do you speak?**
+Native Estonian, fluent Norwegian.
+
+_That's all for now — have a great day._
